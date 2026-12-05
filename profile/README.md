@@ -87,7 +87,7 @@ Full rules: **[MANIFESTO.md](MANIFESTO.md)**.
 
 <!-- REPO-MAP:START -->
 
-<p align="center"><sub>PUBLIC REPOSITORY MAP · 9 public repos · generated 2026-12-04 01:11 UTC · <a href="MANIFESTO.md">filing rules</a></sub></p>
+<p align="center"><sub>PUBLIC REPOSITORY MAP · 9 public repos · generated 2026-12-05 07:22 UTC · <a href="MANIFESTO.md">filing rules</a></sub></p>
 
 ```mermaid
 flowchart LR
@@ -112,7 +112,7 @@ flowchart LR
 | **products** | 2 | [`project-rocco-student-kit`](https://github.com/aura-lab-wm/project-rocco-student-kit), [`project-rocco-web`](https://github.com/aura-lab-wm/project-rocco-web) | 2026-06-08 |
 | **identity** | 1 | [`.github`](https://github.com/aura-lab-wm/.github) | — |
 | **ops** | 3 | [`ops-phd-defence`](https://github.com/aura-lab-wm/ops-phd-defence), [`ops-telemetrify`](https://github.com/aura-lab-wm/ops-telemetrify), [`ops-toast`](https://github.com/aura-lab-wm/ops-toast) | 2026-11-16 |
-| **unfiled** | 3 | [`auralab-releases`](https://github.com/aura-lab-wm/auralab-releases), [`muster`](https://github.com/aura-lab-wm/muster), [`traceharness`](https://github.com/aura-lab-wm/traceharness) | 2026-12-04 |
+| **unfiled** | 3 | [`auralab-releases`](https://github.com/aura-lab-wm/auralab-releases), [`muster`](https://github.com/aura-lab-wm/muster), [`traceharness`](https://github.com/aura-lab-wm/traceharness) | 2026-12-05 |
 
 <sub><b>unfiled</b> names match no rule in the naming table — file them or extend the table.</sub>
 
